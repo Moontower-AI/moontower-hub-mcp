@@ -1,0 +1,15 @@
+# /etc/systemd/system/moontower-hub.service
+[Unit]
+Description=Moontower Knowledge Hub MCP Server
+After=network.target
+
+[Service]
+User=www-data
+WorkingDirectory=/opt/moontower-hub
+EnvironmentFile=/opt/moontower-hub/.env
+ExecStart=/opt/moontower-hub/.venv/bin/python server.py
+Restart=always
+RestartSec=3
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,10 @@
+# Secrets and per-deployment config
+.env
+.env.*
+!.env.example
+tenants.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
